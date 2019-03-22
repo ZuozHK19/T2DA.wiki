@@ -1,3 +1,3 @@
-* „Digital Awarness Tracks“ is a tool to increase Digital Literacy. It is meant to help students to get aware of the Tracks they are leaving while surfing through the internet.
+* T2DA means „Tracks to Digital Awarness“. It is a tool to increase Data Literacy. It is meant to help students to get aware of the tracks they are leaving while surfing through the internet. It‘s a track to data awarness.
 
-* We wanted to create a tool that analyses someones tracks on the basis of the browsers history. 
+* T2DA is a tool that analyses your tracks on the basis of your browser’s history. By visualizing the results of the analysis it increases awarness and helps you to avoid leaving unnecessary tracks. At the same time, it is a educational tool that helps students to learn more about the basical principls of Data Science.
