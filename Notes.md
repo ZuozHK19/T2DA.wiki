@@ -32,37 +32,37 @@ https://myshadow.org/
 
 Accessing web browser history
 
-https://github.com/chitianhao/browser-history-analyzer
-https://www.foxtonforensics.com/browser-history-examiner/
-https://chrome.google.com/webstore/detail/better-history/egehpkpgpgooebopjihjmnpejnjafefi?hl=en-US
-http://blog.milkshake-island.com/post/101938114653/conveying-a-better-experience
-http://www.mikeonads.com/2008/07/13/using-your-browser-url-history-estimate-gender/
-https://www.mitec.cz/ihb.html
-https://books.google.co.uk/books?id=J8h8VWUmDuYC&dq=forensic+open+source+browser&source=gbs_navlinks_s
-https://www.fireeye.com/services/freeware.html/web_historian.html
-https://www.tomsguide.com/us/browsing-history-sale-defcon25,news-25570.html
+	* https://github.com/chitianhao/browser-history-analyzer
+	* https://www.foxtonforensics.com/browser-history-examiner/
+	* https://chrome.google.com/webstore/detail/better-history/egehpkpgpgooebopjihjmnpejnjafefi?hl=en-US
+	* http://blog.milkshake-island.com/post/101938114653/conveying-a-better-experience
+	* http://www.mikeonads.com/2008/07/13/using-your-browser-url-history-estimate-gender/
+	* https://www.mitec.cz/ihb.html
+	* https://books.google.co.uk/books?id=J8h8VWUmDuYC&dq=forensic+open+source+browser&source=gbs_navlinks_s
+	* https://www.fireeye.com/services/freeware.html/web_historian.html
+	* https://www.tomsguide.com/us/browsing-history-sale-defcon25,news-25570.html
 
 .. Specifically the SQLite database on Mozilla Firefox
 
-https://wiki.mozilla.org/Browser_History
-http://2016.padjo.org/tutorials/sqlite-your-browser-history/
-https://gist.github.com/dropmeaword/9372cbeb29e8390521c2
-https://forensicswiki.org/wiki/Mozilla_Firefox_3_History_File_Format
+	* https://wiki.mozilla.org/Browser_History
+	* http://2016.padjo.org/tutorials/sqlite-your-browser-history/
+	* https://gist.github.com/dropmeaword/9372cbeb29e8390521c2
+	* https://forensicswiki.org/wiki/Mozilla_Firefox_3_History_File_Format
 
 .. Specifically for Chromium / Google Chrome
 
-https://developer.chrome.com/extensions/history#type-HistoryItem
+	* https://developer.chrome.com/extensions/history#type-HistoryItem
 
 Internet Whitelists and Blacklists
 
-https://community.opendns.com/domaintagging/
-http://www.phishtank.com/developer_info.php
-http://s3-us-west-1.amazonaws.com/umbrella-static/index.html
-https://filterlists.com/
-https://opendata.rapid7.com/sonar.fdns_v2/ (25 GB 8-O)
+	* https://community.opendns.com/domaintagging/
+	* http://www.phishtank.com/developer_info.php
+	* http://s3-us-west-1.amazonaws.com/umbrella-static/index.html
+	* https://filterlists.com/
+	* https://opendata.rapid7.com/sonar.fdns_v2/ (25 GB 8-O)
 
 Of historic interest
 
-https://wiki.mozilla.org/Browser_History
-https://github.com/KevinGoodsell/mork-converter
-https://wiki.mozilla.org/Mork
+	* https://wiki.mozilla.org/Browser_History
+	* https://github.com/KevinGoodsell/mork-converter
+	* https://wiki.mozilla.org/Mork
