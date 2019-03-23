@@ -8,11 +8,11 @@ Zuoz 2019
 
 ## The Internet is consuming your time
 
-- Screen Time Monitor: how much time of which websites 
+- Screen Time Monitor: how much time are you spending on which websites?
 
 ![](https://raw.githubusercontent.com/ZuozHK19/T2DA/master/images/screentime.png)
  
-and grabbing your data
+and which of these are grabbing your data?
 
 Imagine…
 
@@ -31,14 +31,13 @@ T2DA means „Tracks to Data Awareness“.
 Three goals
 
 - It is meant to help students to get aware of the **tracks** they are leaving while surfing through the internet. 
-    - By visualizing the results of the analysis it **increases awareness** and helps you to avoid leaving unnecessary tracks. 
-
+- By visualizing the results of the analysis it **increases awareness** and helps you to avoid leaving unnecessary tracks. 
 - It is a tool to increase Data Literacy. It‘s a track to data awareness. 
-    - At the same time, it is a **educational tool **that helps students to learn more about the basic principles of Data Science.  
+- At the same time, it is a **educational tool** that helps students to learn more about the basic principles of Data Science. (Imagine analyzing your history in class and discussing the results & implications)
   
  ![](https://raw.githubusercontent.com/ZuozHK19/T2DA/master/images/sketch.jpg)
 
-- T2DA is also a tool that provides anynomized open source **data for research.** 
+- T2DA is also a tool that can be used to provide "anonymized" open source **data for research.** 
 
 How does T2DA work? - The basic idea
 
@@ -48,15 +47,14 @@ How does T2DA work? - The basic idea
     - a black list 
     - a white list 
     - … 
-
 - T2DA gives you a report of your activities and recommendations. 
-- T2DA gives you the opportunity to share this list with researchers. 
+- T2DA gives you the opportunity to share your data with researchers. 
 
 Problems
 
 - How to encourage users to use T2DA? 
     - How to keep the report simple? 
-    - How to avoid a moral or apokalyptic wording? 
+    - How to avoid a moral or apocalyptic wording? 
     - How to convince users to trust T2DA? 
 
 - How to organize the deeper filtering? 
@@ -65,7 +63,9 @@ Problems
 Related projects
 
 - Digitale Gesellschaft Schweiz  
-Spy Pi 
+- Spy Pi 
 - Chaos Communication Club 
 
 Credits
+Team **Data literacy** @Open Education Hackdays Zuoz 2019:
+Sophia, Moriz, Pauline, Jürg, Oleg, Reto 
