@@ -1,69 +1,71 @@
+Zuoz 2019
+
+# Data Literacy Project
+
 * T2DA means „Tracks to Digital Awarness“. It is a tool to increase Data Literacy. It is meant to help students to get aware of the tracks they are leaving while surfing through the internet. It‘s a track to data awarness.
 
 * T2DA is a tool that analyses your tracks on the basis of your browser’s history. By visualizing the results of the analysis it increases awarness and helps you to avoid leaving unnecessary tracks. At the same time, it is a educational tool that helps students to learn more about the basical principls of Data Science.
 
+## The Internet is consuming your time
 
-Zuoz 2019
-Data Literacy Project
+- Screen Time Monitor: how much time of which websites 
 
-
-The Internet is consuming your time
-    • Screen Time Monitor: how much time of which websites
-
-… and grabbing your data
+![](https://raw.githubusercontent.com/ZuozHK19/T2DA/master/images/screentime.png)
  
+and grabbing your data
+
 Imagine…
-… you had a tool 
-    • that would give you informations about the tracks you were leaving
-    • that would increase your awarness about the problem of data literacy
 
+![](https://raw.githubusercontent.com/ZuozHK19/T2DA/master/images/data.png)
 
+… you had a tool
 
-
-
+- that would give you informations about the tracks you were leaving 
+- that would increase your awareness about the problem of **data literacy** 
+- that would be open source and usable offline, minimizing further risk to your privacy
 
 Our answer: T2DA
- T2DA means „Tracks to Data Awarness“. 
 
-
-
+T2DA means „Tracks to Data Awareness“.
 
 Three goals
-    • It is meant to help students to get aware of the tracks they are leaving while surfing through the internet. 
-        ◦ By visualizing the results of the analysis it increases awarness and helps you to avoid leaving unnecessary tracks. 
 
-    • It is a tool to increase Data Literacy. It‘s a track to data awarness.
-        ◦ At the same time, it is a educational tool that helps students to learn more about the basical principls of Data Science.
+- It is meant to help students to get aware of the **tracks** they are leaving while surfing through the internet. 
+    - By visualizing the results of the analysis it **increases awareness** and helps you to avoid leaving unnecessary tracks. 
 
-    • T2DA is a tool that provides anynomized open source data for research. 
+- It is a tool to increase Data Literacy. It‘s a track to data awareness. 
+    - At the same time, it is a **educational tool **that helps students to learn more about the basic principles of Data Science.  
+  
+ ![](https://raw.githubusercontent.com/ZuozHK19/T2DA/master/images/sketch.jpg)
 
+- T2DA is also a tool that provides anynomized open source **data for research.** 
 
 How does T2DA work? - The basic idea
-    • T2DA analyses your tracks on the basis of your browser’s history. 
-    • T2DA anonymizes the data.
-    • T2DA matches this list with different lists of websites:
-        ◦ a black list
-        ◦ a white list
-        ◦ …
-    • T2DA gives you a report of your activities and recommendations. 
-    • T2DA gives you the opportunity to share this list with researchers.    
 
+- T2DA analyses your tracks on the basis of your browser’s history. 
+- T2DA anonymizes the data. 
+- T2DA matches this list with different lists of websites: 
+    - a black list 
+    - a white list 
+    - … 
+
+- T2DA gives you a report of your activities and recommendations. 
+- T2DA gives you the opportunity to share this list with researchers. 
 
 Problems
-    • How to encourage users to use T2DA?
-        ◦ How to keep the report simple? 
-        ◦ How to avoid a moral or apokalyptic wording? 
-        ◦ How to convince users to trust T2DA?
-    • How to organize the deeper filtering?
-    • How to do research with the data provided?
 
+- How to encourage users to use T2DA? 
+    - How to keep the report simple? 
+    - How to avoid a moral or apokalyptic wording? 
+    - How to convince users to trust T2DA? 
 
-
+- How to organize the deeper filtering? 
+- How to do research with the data provided? 
 
 Related projects
-    • Digitale Gesellschaft Schweiz
-Spy Pi
-    • Chaos Communication Club
+
+- Digitale Gesellschaft Schweiz  
+Spy Pi 
+- Chaos Communication Club 
 
 Credits
-
