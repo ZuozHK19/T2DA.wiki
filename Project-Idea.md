@@ -1,3 +1,69 @@
 * T2DA means „Tracks to Digital Awarness“. It is a tool to increase Data Literacy. It is meant to help students to get aware of the tracks they are leaving while surfing through the internet. It‘s a track to data awarness.
 
 * T2DA is a tool that analyses your tracks on the basis of your browser’s history. By visualizing the results of the analysis it increases awarness and helps you to avoid leaving unnecessary tracks. At the same time, it is a educational tool that helps students to learn more about the basical principls of Data Science.
+
+
+Zuoz 2019
+Data Literacy Project
+
+
+The Internet is consuming your time
+    • Screen Time Monitor: how much time of which websites
+
+… and grabbing your data
+ 
+Imagine…
+… you had a tool 
+    • that would give you informations about the tracks you were leaving
+    • that would increase your awarness about the problem of data literacy
+
+
+
+
+
+
+Our answer: T2DA
+ T2DA means „Tracks to Data Awarness“. 
+
+
+
+
+Three goals
+    • It is meant to help students to get aware of the tracks they are leaving while surfing through the internet. 
+        ◦ By visualizing the results of the analysis it increases awarness and helps you to avoid leaving unnecessary tracks. 
+
+    • It is a tool to increase Data Literacy. It‘s a track to data awarness.
+        ◦ At the same time, it is a educational tool that helps students to learn more about the basical principls of Data Science.
+
+    • T2DA is a tool that provides anynomized open source data for research. 
+
+
+How does T2DA work? - The basic idea
+    • T2DA analyses your tracks on the basis of your browser’s history. 
+    • T2DA anonymizes the data.
+    • T2DA matches this list with different lists of websites:
+        ◦ a black list
+        ◦ a white list
+        ◦ …
+    • T2DA gives you a report of your activities and recommendations. 
+    • T2DA gives you the opportunity to share this list with researchers.    
+
+
+Problems
+    • How to encourage users to use T2DA?
+        ◦ How to keep the report simple? 
+        ◦ How to avoid a moral or apokalyptic wording? 
+        ◦ How to convince users to trust T2DA?
+    • How to organize the deeper filtering?
+    • How to do research with the data provided?
+
+
+
+
+Related projects
+    • Digitale Gesellschaft Schweiz
+Spy Pi
+    • Chaos Communication Club
+
+Credits
+
