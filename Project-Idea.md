@@ -24,11 +24,11 @@ Imagine…
 - that would increase your awareness about the problem of **data literacy** 
 - that would be open source and usable offline, minimizing further risk to your privacy
 
-Our answer: T2DA
+## Our answer: T2DA
 
 T2DA means „Tracks to Data Awareness“.
 
-Three goals
+### Three goals
 
 - It is meant to help students to get aware of the **tracks** they are leaving while surfing through the internet. 
 - By visualizing the results of the analysis it **increases awareness** and helps you to avoid leaving unnecessary tracks. 
@@ -39,7 +39,7 @@ Three goals
 
 - T2DA is also a tool that can be used to provide "anonymized" open source **data for research.** 
 
-How does T2DA work? - The basic idea
+### How does T2DA work? - The basic idea
 
 - T2DA analyses your tracks on the basis of your browser’s history. 
 - T2DA anonymizes the data. 
@@ -50,7 +50,7 @@ How does T2DA work? - The basic idea
 - T2DA gives you a report of your activities and recommendations. 
 - T2DA gives you the opportunity to share your data with researchers. 
 
-Problems
+### Problems
 
 - How to sufficiently anonymize the data?
 - How to encourage users to use T2DA? 
@@ -61,13 +61,13 @@ Problems
 - How to organize the deeper filtering? 
 - How to do research with the data provided? 
 
-Related projects
+### Related projects
 
 - Digitale Gesellschaft Schweiz  
 - Spy Pi 
 - Chaos Communication Club 
 
-Credits
+### Credits
 
 Team **Data literacy** @Open Education Hackdays Zuoz 2019:
 
