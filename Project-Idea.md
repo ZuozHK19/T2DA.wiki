@@ -52,6 +52,7 @@ How does T2DA work? - The basic idea
 
 Problems
 
+- How to sufficiently anonymize the data?
 - How to encourage users to use T2DA? 
     - How to keep the report simple? 
     - How to avoid a moral or apocalyptic wording? 
@@ -67,5 +68,7 @@ Related projects
 - Chaos Communication Club 
 
 Credits
+
 Team **Data literacy** @Open Education Hackdays Zuoz 2019:
+
 Sophia, Moriz, Pauline, Jürg, Oleg, Reto 
