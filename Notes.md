@@ -8,8 +8,6 @@ Impressions of a recent Datenspaziergang with kids in Bern
 https://opendata.utou.ch/datawalks/2019-march/
 
 Target audiences:
-    - Children (Age 0 - 6) (! possible very hard)
-    - Primary students (Age 7 - 12)
     - Secundary students (Age 12- 15)
     - Gymnasium (15 - 18)
     - General public    
