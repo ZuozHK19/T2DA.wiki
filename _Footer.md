@@ -1,0 +1,1 @@
+This project allows you to extract and analyse your browser history form Firefox web browser.
