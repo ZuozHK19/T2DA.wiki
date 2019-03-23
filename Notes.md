@@ -9,9 +9,9 @@ https://opendata.utou.ch/datawalks/2019-march/
 
 Target audiences:
 
-    - Secundary students (Age 12- 15)
-    - Gymnasium (15 - 18)
-    - General public    
+   - Secundary students (Age 12- 15)
+   - Gymnasium (15 - 18)
+   - General public    
     
 What should the Target Audiences understand?
 
