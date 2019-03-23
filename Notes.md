@@ -8,11 +8,13 @@ Impressions of a recent Datenspaziergang with kids in Bern
 https://opendata.utou.ch/datawalks/2019-march/
 
 Target audiences:
+
     - Secundary students (Age 12- 15)
     - Gymnasium (15 - 18)
     - General public    
     
 What should the Target Audiences understand?
+
    - Datenspuren
    - What Algorithms do and how they work & what they are
    - How to validate and check data (who is trust worthy?)
